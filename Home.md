@@ -28,4 +28,4 @@ Al ser un lenguaje con tipado dinámico y permitir duck typing, en Python no es 
 
 Tal como mencione anteriormente Python se basa en “tipificación por comportamiento” o “duck typing” es un tipo de enfoque, no es necesario especificar el tipo exacto. Usará el método, si un objeto da una definición de ese método, todavía puede usarlo como su comportamiento. Puedes trabajar con objetos de diferentes herencias que exigen implementar el mismo comportamiento sin conocer el tipo en tiempo de ejecución. 
 
-Python es un lenguaje de tipado di
+Python es un lenguaje de tipado dinámico. Se puede trabajar con objetos de diferentes clases que implementen el mismo método sin necesidad de conocer su tipo exacto en tiempo de compilación. 
